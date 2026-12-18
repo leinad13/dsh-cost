@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session cost",
+    "description": "Shows the current session's estimated cost in USD beside the token usage under the composer. It prices provider-reported input, cache, and output tokens with DeepSeek's list rates, using peak or off-peak rates for each request time. A tilde marks the reading as an estimate; unpriced models produce a lower bound when other tokens are priced, or a dash when none can be priced. The reading follows the composer's Compact/Detailed statistics preference by shortening its decimals in Compact mode. This is not your account balance or invoice, and it excludes discounts and non-token fees."
+  }
+}
